@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Personal Website</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <div class="container" role="navigation" aria-label="Primary navigation">
+      <h1>Welcome to My Personal Website</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <section>
+    <div class="main-container">
+      <div class="image">
+        <img src="Main photo.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section id="home" role="banner" aria-label="Introduction home section">
+    <div class="content">
+      <h2>Hi! I'm Jieca Marie Malacad</h2>
+      <p>A passionate full-stack developer and UI/UX designer with 3+ years of experience creating beautiful, user-friendly websites and applications.</p>
+      <a href="#resume" class="button">View My Resume</a>
+    </div>
+  </section>
+
+  <section id="resume" aria-labelledby="resume-title">
+    <h2 id="resume-title">Resume</h2>
+    <div class="container">
+      <div class="resume-section" aria-label="Education">
+        <h3>Educational Background:</h3>
+        <ul>
+          <br></strong>Primary: Bugtong Elementary School<br>Bugtong Mandaon Masbate<br>(SY. 2016-2017) </p>
+                <br>Secondary: Bugtong National High School<br>
+                Bugtong Mandaon Masbate<br>
+                (SY. 2022-2023)<br>
+                <br>Tertiary: Bachelor of Science in Computer Science<br>
+                DEBESMSCAT<br>
+                Cabitan Mandaon Masbate<br>
+                SY. 2026-2027<br><br> 
+          <li><strong>Certified Front-End Developer</strong>, FreeCodeCamp, 2029</li>
+        </ul>
+      </div>
+      <div class="resume-section" aria-label="Work Experience">
+        <h3>Work Experience:</h3>
+        <ul>
+          <li><strong>Software Developer</strong> at XYZ Corporation (2035 - Present)<br />Developed and maintained multiple software applications using java and python.</li>
+          <li><strong>Data Analyst</strong> at DEF Company (2026 - 2027)<br />Analyzed and visualized data to inform business decisions, using tools such as excel and tableau.</li>
+        </ul>
+      </div>
+      <div class="resume-section" aria-label="Skills">
+        <section id="skills">
+        <h3>Skills:</h3>
+        <h4>Technical Skills</h4>
+         <ul> 
+           
+<div class="container">
+    <div class="progress-bar">
+      <div class="progress" style="width:70%"></div>
+    </div>
+    <p>JavaScript (70%)</p>
+  </div>
+  
+  <div class="container">
+    <div class="progress-bar">
+      <div class="progress" style="width:80%"></div>
+    </div>
+    <p>HTML & CSS (80%)</p>
+  </div>
+
+  <div class="container">
+    <div class="progress-bar">
+      <div class="progress" style="width:60%"></div>
+    </div>
+    <p>Adobe Photoshop (60%)</p>
+  </div>
+            </ul> 
+            <h4>Soft Skills</h4> 
+            <ul>
+                <li>Communication</li>
+                 <li>Problem Solving</li> 
+                 <li>Teamwork</li>
+                  <li>Creativity</li>
+                   <li>Time Management</li>
+             <li>Adaptability</li>
+             </ul>       
+    </section>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Projects</h2>
+    <div class="projects-grid" role="list">
+      <article class="project-card" role="listitem" tabindex="0" aria-label="Project: Portfolio Website">
+        <img src="portfolio website.png" alt="Screenshot of Portfolio Website project" />
+        <div class="content">
+          <h3>Portfolio Website</h3>
+          <p>A clean, responsive portfolio website showcasing my skills and projects, built with semantic HTML and modern CSS.</p>
+        </div>
+      </article>
+      <article class="project-card" role="listitem" tabindex="0" aria-label="Project: Blog Template">
+        <img src="game.png" alt="Screenshot of Blog Template project" />
+        <div class="content">
+          <h3>Game Development</h3>
+          <p>A 2D and 3D game using game engines like Unity of Unreal Engine.</p>
+        </div>
+      </article>
+      <article class="project-card" role="listitem" tabindex="0" aria-label="Project: Landing Page">
+        <img src="image classification.png" alt="Screenshot of Landing Page project" />
+        <div class="content">
+          <h3>Image Classification</h3>
+          <p>A model that classify images using deep learning techniques like convolutional neural networks.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <h2 id="about-title">About Me</h2>
+    <div class="content container">
+      <img src="IMG_20250904_082741.jpg" alt="Portrait photo of Jieca Marie Malacad" />
+      <div class="text">
+        <p>Hello! I'm Jieca Marie,I graduated from Dr. Emilio B. Espinosa Sr. Memorial State College of Agriculture and Technology with a degree of Bachelor of Science in Computer Science. I'm a web developer who loves crafting beautiful and functional websites. I enjoy solving problems and learning new technologies. When I'm not coding, I like playing volleyball, reading books, and exploring new places.</p>
+        <p>My goal is to create digital experiences that are accessible, user-friendly, and visually appealing. I believe good design and clean code go hand in hand.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Contact Me</h2>
+    <div class="container">
+      <p>If you'd like to get in touch, feel free to reach out via email or phone. I'm open to freelance projects, collaborations, or just a friendly chat!</p>
+      <div class="contact-info" role="contentinfo">
+        <p><strong>Email:</strong> <a href="jiecamariemalacad0@gmail.com">jiecamariemalacad08@gmail.com</a></p>
+        <p><strong>Phone:</strong> <a href="09816634577">09816634577</a></p>
+        <p><strong>Location:</strong> Bugtong Mandaon Masbate</p>
+      </div>
+      <div class="social-links" role="navigation" aria-label="Social media links">
+        <a href="https://www.facebook.com/share/1RWdRzuspd/" target="_blank" rel="noopener noreferrer" aria-label="Facebook profile">in</a>
+        <a href="https://github.com/jiecamariemalacad08-cpu" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GH</a>
+        <a href="https://www.tiktok.com/@prtty_mjmalacad8?_t=ZS-8zRVKRSC664&_r=1" target="_blank" rel="noopener noreferrer" aria-label="Tiktok profile">tw</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Jieca Marie Malacad. All rights reserved.</p>
+  </footer>
+</body>
+</html>
